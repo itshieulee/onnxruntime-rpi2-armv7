@@ -1,0 +1,2 @@
+onnxruntime==1.28.0 --hash=sha256:e8a08f7fd04d30b8aae8f8cf1b12e4f438be27004ec6aea9137f68c845849003
+protobuf==4.25.8 --hash=sha256:15a0af558aa3b13efef102ae6e4f3efac06f1eea11afb3a57db2901447d9fb59

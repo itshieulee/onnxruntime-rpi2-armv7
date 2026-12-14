@@ -1,0 +1,3 @@
+ c0bb220cb6e6f4e0fabb6f6db9efd53390ef5e56 cmake/external/emsdk (c0bb220)
+ 7a2ed51a6b682a83e345ff49fc4cfd7ca47550db cmake/external/libprotobuf-mutator (7a2ed51)
+ 2bb50465112feca9003e1ed654d77f01ff1415ca cmake/external/onnx (2bb5046)

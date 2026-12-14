@@ -1,0 +1,9 @@
+dist/
+MANIFEST.json
+SHA256SUMS.txt
+native-smoke-result.json
+artifacts/
+__pycache__/
+*.zip
+*.zip.sha256
+.venv/
